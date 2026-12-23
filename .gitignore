@@ -1,0 +1,32 @@
+# Сборка CMake и Visual Studio
+build/
+out/
+cmake-build-*/
+.vs/
+out/build/
+
+# Пользовательские файлы IDE
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+
+# Временные файлы компилятора
+*.obj
+*.o
+*.pdb
+*.idb
+*.ilk
+*.exp
+*.lib
+*.log
+*.tmp
+
+# Возможные локальные файлы CMake/CTest
+Testing/
+CTestTestfile.cmake
+cmake_install.cmake
+CMakeCache.txt
+CMakeFiles/
